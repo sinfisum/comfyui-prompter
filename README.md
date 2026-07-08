@@ -4,6 +4,8 @@
 
 A custom ComfyUI node to save, manage, and load prompts with a searchable dropdown, smart auto-save, and multi-file storage.
 
+![Image alt](https://github.com/sinfisum/comfyui-prompter/raw/main/assets/1.png)
+
 ## ✨ Features
 
 - **🔍 Searchable Dropdown**: Quickly find and load saved prompts (supports search like model loaders).
